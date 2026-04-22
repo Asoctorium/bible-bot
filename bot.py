@@ -3,7 +3,7 @@ import asyncio
 from aiogram import Bot, Dispatcher, types
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 
-TOKEN = "8732826601:AAFyAHSe4f3kCoCaYr5iJxuRKqAP1uotFRk"
+TOKEN = "8732826601:AAGGCR77aiVD0MktugJ0S8mBrxc9QJkd9ZE"
 
 # --- загрузка только Нового Завета ---
 def load_verses():
